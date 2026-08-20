@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Zikha & Rizki</title>
+    <meta name="description" content="Undangan Pernikahan Zikha Alfin Nabila & Rizki Aji Pratama">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (CDN for easy aesthetic styling) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['"Cormorant Garamond"', 'serif'],
+                        'cursive': ['"Great Vibes"', 'cursive'],
+                        'sans': ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        sage: '#879679',
+                        gold: '#C5A880',
+                        dark: '#2C3525'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Smooth Scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Hide scrollbar for cleaner look */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #879679; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #5a6650; }
+
+        /* Background Slideshow Animation */
+        .bg-slideshow {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: -2;
+            background-color: #000;
+        }
+        .bg-slideshow img {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            animation: fadeZoom 18s infinite;
+        }
+        .bg-slideshow img:nth-child(1) { animation-delay: 0s; }
+        .bg-slideshow img:nth-child(2) { animation-delay: 6s; }
+        .bg-slideshow img:nth-child(3) { animation-delay: 12s; }
+
+        @keyframes fadeZoom {
+            0% { opacity: 0; transform: scale(1); }
+            10% { opacity: 0.6; }
+            25% { opacity: 0.6; }
+            33% { opacity: 0; transform: scale(1.05); }
+            100% { opacity: 0; transform: scale(1.05); }
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Gallery Auto Fade Animation */
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 0.5rem;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            animation: pulseFade 4s infinite alternate;
+        }
+        
+        /* Stagger the animation for a beautiful random fade effect across the 3 columns */
+        .gallery-item:nth-child(3n+1) img { animation-delay: 0s; }
+        .gallery-item:nth-child(3n+2) img { animation-delay: 1.5s; }
+        .gallery-item:nth-child(3n+3) img { animation-delay: 3s; }
+
+        @keyframes pulseFade {
+            0% { opacity: 0.75; transform: scale(1); }
+            100% { opacity: 1; transform: scale(1.05); }
+        }
+
+        /* Scroll Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Music Button Spin */
+        .spin { animation: spin 4s linear infinite; }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body class="font-sans antialiased text-dark overflow-hidden" id="bodyWrap">
+
+    <!-- Romantic Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/04/28/audio_82c2323e0e.mp3?filename=beautiful-piano-107775.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Controller -->
+    <button id="musicToggle" class="fixed bottom-6 right-6 z-50 bg-gold text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center hidden" onclick="toggleMusic()">
+        <i class="fas fa-compact-disc spin" id="musicIcon"></i>
+    </button>
+
+    <!-- Auto Slideshow Background -->
+    <div class="bg-slideshow">
+        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEi1-FAabcP92101deYtRedjmIyg9_KCRAa1vQRno_dcdjWEoBzmn2-B3JqxicLPLfZuyWkMU3yM0xqpKS1R7j29r7Gn786yLQdlM5EIkBdo-FEicEj-bLN5maeun6SbFZmOxMMePsSzXWPo-lCN0MpEcXSHiL-1Yl8iyCfHhoDojw-RhwSQcUnlkJyWE7W5" alt="Bg 1">
+        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgOh7UHuJq7aoJgXxKc80VAOQYIGtes3FgO2X6CmgryT6ztRzx3ZHDhYxVe5UN1lG0fwq4WQftlYt0XwWq3sOTpkSRsJJWFWl6MvLmIxAKtMvwaGaigtsz3wLn-x5xT89sKMShJ8k8G7YCgVl7Ze9bXyl14bFlcUz6Yj_qO7G3Hh5S0o4maqkfTB0k-wmBF" alt="Bg 2">
+        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEh5izrSy2HduQFThFhtsyi7Y0wpyir_ElrnH5Q76sW7g2W6O7uMTqKV1x0dxqSvh9IzNvO7Yux9wgQ0ODoXQKpNL8cDtrixOgilAzJqED__khZNKvYGNR8pp2zNzXJbzqKqeAGw2Vj8trjYLfNfc5NgTiJAcUZa_CqC37495Bn0EmZSBuwrnfwYSwTYPyoN" alt="Bg 3">
+    </div>
+
+    <!-- Dark Overlay for Readability -->
+    <div class="fixed inset-0 z-[-1] bg-black/40"></div>
+
+    <!-- ================= COVER PAGE ================= -->
+    <div id="coverPage" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-black/60 backdrop-blur-sm text-white transition-opacity duration-1000">
+        <p class="font-sans tracking-[0.2em] text-sm uppercase mb-4 text-gold">The Wedding Of</p>
+        <h1 class="font-cursive text-6xl md:text-8xl mb-8 text-center text-white drop-shadow-lg">Zikha & Rizki</h1>
+        
+        <div class="mt-8 text-center bg-white/10 p-6 rounded-xl backdrop-blur-md border border-white/20">
+            <p class="font-sans text-sm mb-2 text-gray-200">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+            <!-- Guest name will be injected here via URL parameter ?to=Name -->
+            <h2 id="guestName" class="font-serif text-3xl font-bold text-gold mb-4">Tamu Undangan</h2>
+            <button onclick="openInvitation()" class="bg-sage hover:bg-dark text-white px-8 py-3 rounded-full transition-all duration-300 font-sans tracking-wider text-sm shadow-[0_0_15px_rgba(135,150,121,0.5)]">
+                <i class="fas fa-envelope-open-text mr-2"></i> BUKA UNDANGAN
+            </button>
+        </div>
+    </div>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main id="mainContent" class="h-screen overflow-y-auto hidden-scrollbar hidden">
+        
+        <!-- Section: Hero -->
+        <section class="min-h-screen flex flex-col items-center justify-center text-center p-4">
+            <div class="glass-card p-8 md:p-12 rounded-2xl max-w-2xl w-full mx-auto text-center reveal">
+                <p class="font-serif italic text-xl mb-2 text-sage">Pernikahan dari</p>
+                <h1 class="font-cursive text-5xl md:text-7xl text-dark mb-4 mt-2">Zikha & Rizki</h1>
+                <p class="font-sans tracking-widest text-sm text-gray-600 mb-6">20 SEPTEMBER 2026</p>
+                <hr class="w-24 border-gold mx-auto mb-6">
+                <p class="font-serif text-gray-700 italic px-4">
+                    "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya diantaramu rasa kasih dan sayang."
+                </p>
+                <p class="font-sans text-xs mt-2 text-gold font-semibold">(QS. Ar-Rum: 21)</p>
+            </div>
+        </section>
+
+        <!-- Section: Pasangan (The Couple) -->
+        <section class="py-20 px-4">
+            <div class="max-w-4xl mx-auto glass-card rounded-3xl p-8 md:p-12 reveal">
+                <div class="text-center mb-12">
+                    <h2 class="font-cursive text-5xl text-sage mb-2">Mempelai</h2>
+                    <p class="font-sans text-sm text-gray-500 tracking-widest">KEDUA MEMPELAI YANG BERBAHAGIA</p>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
+                    <!-- Bride -->
+                    <div class="text-center w-full md:w-5/12">
+                        <div class="w-40 h-40 md:w-56 md:h-56 mx-auto rounded-full overflow-hidden border-4 border-gold shadow-xl mb-6">
+                            <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgDSV6WiU1DrPqOlFNEWWVb10y50_ccFxw0wrhpvjtAMp738SUzIneTKii6GdD2bkBjpZNl8mNKazkosmuqs92sDC4Ik6LRpMowK09uSI1DBZZ1WpWaH47OWK6WGoag-RLHl1G2fu9A3WYagUZin5jW4_xYjosiwSizY5q88qabCsyVFeMFgBOYvczHP7wK" alt="Zikha" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="font-serif text-3xl font-bold text-dark mb-2">Zikha Alfin Nabila</h3>
+                        <p class="font-sans text-sm text-gray-600">Putri dari:<br><span class="font-semibold text-sage">Bapak Sutrisno & Ibu Maghfiroh</span></p>
+                        <p class="font-sans text-xs text-gray-500 mt-2">Candi RT 008 RW 001 Beji,<br>Andong, Boyolali</p>
+                    </div>
+
+                    <!-- Ampersand -->
+                    <div class="font-cursive text-6xl text-gold hidden md:block">&</div>
+
+                    <!-- Groom -->
+                    <div class="text-center w-full md:w-5/12">
+                        <div class="w-40 h-40 md:w-56 md:h-56 mx-auto rounded-full overflow-hidden border-4 border-gold shadow-xl mb-6">
+                            <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgGWReeP7OD3KAP617m0PMuaSpFlbvF_Y0b7JK7-12ntdBDol9jbHLxfTlaZtwh-qd8IkFBtYW1ayun6g0q_-qLmAjpmFpKpS3z_bF0lLdkU1e5biYLRkT2d2ms_b9M81xkWuuhCl1laYyvmS22n5AzdyJsvHbIehEu0__A5d6iHBBU3fWrp943fYqs1Aqh" alt="Rizki" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="font-serif text-3xl font-bold text-dark mb-2">Rizki Aji Pratama</h3>
+                        <p class="font-sans text-sm text-gray-600">Putra dari:<br><span class="font-semibold text-sage">Bapak Wahyono & Ibu Suratmi</span></p>
+                        <p class="font-sans text-xs text-gray-500 mt-2">Gejugan RT 006 RW 001 Pelemrejo,<br>Andong, Boyolali</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Rangkaian Acara (Events) -->
+        <section class="py-20 px-4">
+            <div class="max-w-6xl mx-auto reveal">
+                <div class="text-center mb-12 glass-card inline-block mx-auto px-10 py-4 rounded-full">
+                    <h2 class="font-cursive text-5xl text-sage">Rangkaian Acara</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Akad Nikah -->
+                    <div class="glass-card rounded-2xl p-8 text-center shadow-lg border-t-4 border-t-gold hover:-translate-y-2 transition-transform duration-300">
+                        <i class="fas fa-ring text-4xl text-gold mb-4"></i>
+                        <h3 class="font-serif text-2xl font-bold text-dark mb-4">Akad Nikah</h3>
+                        <div class="font-sans text-sm text-gray-700 mb-6 space-y-2">
+                            <p class="font-semibold text-lg text-sage">Jum'at</p>
+                            <p class="text-2xl font-serif">18</p>
+                            <p>September 2026</p>
+                            <hr class="my-4 border-gray-300">
+                            <p class="font-semibold">Tempat:</p>
+                            <p>KUA Kec. Andong</p>
+                        </div>
+                        <a href="https://maps.app.goo.gl/2BhE8sYWAhvC8oXJ8" target="_blank" class="inline-block bg-sage hover:bg-dark text-white font-sans text-xs tracking-wider py-2 px-6 rounded-full transition-colors">
+                            <i class="fas fa-map-marker-alt mr-2"></i> BUKA GOOGLE MAPS
+                        </a>
+                    </div>
+
+                    <!-- Resepsi -->
+                    <div class="glass-card rounded-2xl p-8 text-center shadow-lg border-t-4 border-t-sage hover:-translate-y-2 transition-transform duration-300 transform md:scale-105 z-10">
+                        <i class="fas fa-glass-cheers text-4xl text-sage mb-4"></i>
+                        <h3 class="font-serif text-2xl font-bold text-dark mb-4">Resepsi</h3>
+                        <div class="font-sans text-sm text-gray-700 mb-6 space-y-2">
+                            <p class="font-semibold text-lg text-gold">Minggu</p>
+                            <p class="text-2xl font-serif">20</p>
+                            <p>September 2026</p>
+                            <hr class="my-4 border-gray-300">
+                            <p class="font-semibold">Tempat:</p>
+                            <p>Kediaman Mempelai Wanita</p>
+                            <p class="text-xs text-gray-500">Candi RT 008/001 Beji, Andong</p>
+                        </div>
+                        <a href="https://maps.app.goo.gl/wDudEX2nVBFKDEgw7" target="_blank" class="inline-block bg-gold hover:bg-yellow-700 text-white font-sans text-xs tracking-wider py-2 px-6 rounded-full transition-colors">
+                            <i class="fas fa-map-marker-alt mr-2"></i> BUKA GOOGLE MAPS
+                        </a>
+                    </div>
+
+                    <!-- Ngunduh Mantu -->
+                    <div class="glass-card rounded-2xl p-8 text-center shadow-lg border-t-4 border-t-gold hover:-translate-y-2 transition-transform duration-300">
+                        <i class="fas fa-home text-4xl text-gold mb-4"></i>
+                        <h3 class="font-serif text-2xl font-bold text-dark mb-4">Ngunduh Mantu</h3>
+                        <div class="font-sans text-sm text-gray-700 mb-6 space-y-2">
+                            <p class="font-semibold text-lg text-sage">Sabtu</p>
+                            <p class="text-2xl font-serif">03</p>
+                            <p>Oktober 2026</p>
+                            <hr class="my-4 border-gray-300">
+                            <p class="font-semibold">Tempat:</p>
+                            <p>Kediaman Mempelai Pria</p>
+                            <p class="text-xs text-gray-500">Gejugan RT 006/001 Pelemrejo, Andong</p>
+                        </div>
+                        <a href="https://maps.app.goo.gl/sjKSYtGiJmaekjFx7" target="_blank" class="inline-block bg-sage hover:bg-dark text-white font-sans text-xs tracking-wider py-2 px-6 rounded-full transition-colors">
+                            <i class="fas fa-map-marker-alt mr-2"></i> BUKA GOOGLE MAPS
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Galeri Berjajar 3 (Gallery) -->
+        <section class="py-20 px-4">
+            <div class="max-w-6xl mx-auto glass-card rounded-3xl p-8 md:p-12 reveal">
+                <div class="text-center mb-10">
+                    <h2 class="font-cursive text-5xl text-sage mb-2">Galeri Momen</h2>
+                    <p class="font-sans text-sm text-gray-500 tracking-widest">KENANGAN INDAH KAMI</p>
+                </div>
+
+                <!-- 3 Columns Grid with Auto Fade Animation (defined in CSS) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEi1-FAabcP92101deYtRedjmIyg9_KCRAa1vQRno_dcdjWEoBzmn2-B3JqxicLPLfZuyWkMU3yM0xqpKS1R7j29r7Gn786yLQdlM5EIkBdo-FEicEj-bLN5maeun6SbFZmOxMMePsSzXWPo-lCN0MpEcXSHiL-1Yl8iyCfHhoDojw-RhwSQcUnlkJyWE7W5" alt="Gallery 1">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgDSV6WiU1DrPqOlFNEWWVb10y50_ccFxw0wrhpvjtAMp738SUzIneTKii6GdD2bkBjpZNl8mNKazkosmuqs92sDC4Ik6LRpMowK09uSI1DBZZ1WpWaH47OWK6WGoag-RLHl1G2fu9A3WYagUZin5jW4_xYjosiwSizY5q88qabCsyVFeMFgBOYvczHP7wK" alt="Gallery 2">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgOh7UHuJq7aoJgXxKc80VAOQYIGtes3FgO2X6CmgryT6ztRzx3ZHDhYxVe5UN1lG0fwq4WQftlYt0XwWq3sOTpkSRsJJWFWl6MvLmIxAKtMvwaGaigtsz3wLn-x5xT89sKMShJ8k8G7YCgVl7Ze9bXyl14bFlcUz6Yj_qO7G3Hh5S0o4maqkfTB0k-wmBF" alt="Gallery 3">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgGWReeP7OD3KAP617m0PMuaSpFlbvF_Y0b7JK7-12ntdBDol9jbHLxfTlaZtwh-qd8IkFBtYW1ayun6g0q_-qLmAjpmFpKpS3z_bF0lLdkU1e5biYLRkT2d2ms_b9M81xkWuuhCl1laYyvmS22n5AzdyJsvHbIehEu0__A5d6iHBBU3fWrp943fYqs1Aqh" alt="Gallery 4">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEihhGi2eQHLxrn5UeHfHt7XrB-OuJiZaiVsPNtA1e1eQ_kKU5774TqNXW-X7IWe8woR50PR_t8D2vd-aVJm98y4yJUzRbwhQLbFim6SnnfBU2pDJ2cVN-O0GmLvhAxlVNF6F6ABpQT9s7kfQldrTX7kSjLEFek5SFe9S54n0HxbFODZOy9F1FS31gtf4iqN" alt="Gallery 5">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgUgyDANj0fqAfZFVSbi6kBaDimTXBDSGHg4OZaf9tLVSYLgW01vm5JJxZieARuGeF76dbuQERQd31NCbCF7d9yxuOnKoYPTa6txRHn5mWTa46wWLBxTn7H6qT-YiWtAIylUqJ8RlNMuJBB6SOyuFYrnjIa5Sh5_O_06A_F_rE-otp05RZpF5L_ooKK3nFS" alt="Gallery 6">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEh5izrSy2HduQFThFhtsyi7Y0wpyir_ElrnH5Q76sW7g2W6O7uMTqKV1x0dxqSvh9IzNvO7Yux9wgQ0ODoXQKpNL8cDtrixOgilAzJqED__khZNKvYGNR8pp2zNzXJbzqKqeAGw2Vj8trjYLfNfc5NgTiJAcUZa_CqC37495Bn0EmZSBuwrnfwYSwTYPyoN" alt="Gallery 7">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEif1O_7Fn6Zh7W6ymJa2_k4R7LQ1VtLbbdoxgnMaSrHfeI5HCSLGglyUIlU_0cw7aJUYOqQCQeJM-8Mjj6lSBU_jz7lXGAtud9v6LjDTMwn19FavMtARmE5ZRUznbuGQNzyVi2rJSEEqrxe0zR1MzMdlObZ_KqXm_HzJeoYvgTTx-_NEXikONaQg3NKwiLX" alt="Gallery 8">
+                    </div>
+                    <div class="gallery-item aspect-square shadow-md">
+                        <!-- Reusing the first image to make a perfect 3x3 grid (9 images total) -->
+                        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEi1-FAabcP92101deYtRedjmIyg9_KCRAa1vQRno_dcdjWEoBzmn2-B3JqxicLPLfZuyWkMU3yM0xqpKS1R7j29r7Gn786yLQdlM5EIkBdo-FEicEj-bLN5maeun6SbFZmOxMMePsSzXWPo-lCN0MpEcXSHiL-1Yl8iyCfHhoDojw-RhwSQcUnlkJyWE7W5" alt="Gallery 9">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Wedding Gift -->
+        <section class="py-20 px-4 mb-10">
+            <div class="max-w-4xl mx-auto glass-card rounded-3xl p-8 md:p-12 reveal text-center">
+                <i class="fas fa-gift text-5xl text-gold mb-4"></i>
+                <h2 class="font-cursive text-5xl text-sage mb-4">Wedding Gift</h2>
+                <p class="font-sans text-sm text-gray-700 mb-10">
+                    Doa restu Anda merupakan karunia yang sangat berarti bagi kami.<br>
+                    Namun, jika Bapak/Ibu/Saudara/i ingin memberikan tanda kasih, dapat disalurkan melalui:
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Zikha Accounts -->
+                    <div class="bg-white/60 p-6 rounded-2xl shadow-sm border border-gray-100">
+                        <h3 class="font-serif font-bold text-xl mb-4 text-dark border-b pb-2">Atas Nama: Zikha Alfin Nabila</h3>
+                        
+                        <div class="flex justify-between items-center bg-white p-3 rounded-lg mb-3 shadow-sm">
+                            <div class="text-left">
+                                <p class="text-xs font-bold text-blue-800">DANA / SHOPEEPAY</p>
+                                <p class="text-sm font-sans font-semibold">085726840116</p>
+                            </div>
+                            <button onclick="copyText('085726840116', this)" class="text-sage hover:text-dark p-2 bg-gray-100 rounded-md text-xs font-bold transition-all"><i class="fas fa-copy mr-1"></i> Copy</button>
+                        </div>
+                        
+                        <div class="flex justify-between items-center bg-white p-3 rounded-lg shadow-sm">
+                            <div class="text-left">
+                                <p class="text-xs font-bold text-orange-600">SEABANK</p>
+                                <p class="text-sm font-sans font-semibold">901181200071</p>
+                            </div>
+                            <button onclick="copyText('901181200071', this)" class="text-sage hover:text-dark p-2 bg-gray-100 rounded-md text-xs font-bold transition-all"><i class="fas fa-copy mr-1"></i> Copy</button>
+                        </div>
+                    </div>
+
+                    <!-- Rizki Accounts -->
+                    <div class="bg-white/60 p-6 rounded-2xl shadow-sm border border-gray-100">
+                        <h3 class="font-serif font-bold text-xl mb-4 text-dark border-b pb-2">Atas Nama: Rizki Aji Pratama</h3>
+                        
+                        <div class="flex justify-between items-center bg-white p-3 rounded-lg mb-3 shadow-sm">
+                            <div class="text-left">
+                                <p class="text-xs font-bold text-blue-800">DANA / SHOPEEPAY</p>
+                                <p class="text-sm font-sans font-semibold">081233858544</p>
+                            </div>
+                            <button onclick="copyText('081233858544', this)" class="text-sage hover:text-dark p-2 bg-gray-100 rounded-md text-xs font-bold transition-all"><i class="fas fa-copy mr-1"></i> Copy</button>
+                        </div>
+                        
+                        <div class="flex justify-between items-center bg-white p-3 rounded-lg shadow-sm">
+                            <div class="text-left">
+                                <p class="text-xs font-bold text-orange-600">SEABANK</p>
+                                <p class="text-sm font-sans font-semibold">901684034116</p>
+                            </div>
+                            <button onclick="copyText('901684034116', this)" class="text-sage hover:text-dark p-2 bg-gray-100 rounded-md text-xs font-bold transition-all"><i class="fas fa-copy mr-1"></i> Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-10 text-center text-white bg-black/50 backdrop-blur-sm mt-auto">
+            <p class="font-serif text-lg italic mb-2">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir memberikan doa restu.</p>
+            <h2 class="font-cursive text-4xl text-gold mt-4 mb-2">Zikha & Rizki</h2>
+            <p class="font-sans text-xs opacity-75 mt-4">© 2026 Zikha & Rizki Wedding. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-20 left-1/2 transform -translate-x-1/2 bg-sage text-white px-4 py-2 rounded-lg shadow-xl opacity-0 transition-opacity duration-300 pointer-events-none z-50">
+        Nomor berhasil disalin!
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // 1. Get Guest Name from URL Parameter (e.g., ?to=Nama+Tamu)
+        // Cara blast ke WA: https://domain-github-kamu.github.io/?to=Budi+Santoso
+        const urlParams = new URLSearchParams(window.location.search);
+        const guestName = urlParams.get('to');
+        if (guestName) {
+            document.getElementById('guestName').innerHTML = guestName.replace(/\+/g, ' ');
+        }
+
+        // 2. Open Invitation Logic
+        const bgMusic = document.getElementById('bgMusic');
+        let isPlaying = false;
+
+        function openInvitation() {
+            // Hide Cover
+            document.getElementById('coverPage').style.opacity = '0';
+            document.body.classList.remove('overflow-hidden');
+            
+            setTimeout(() => {
+                document.getElementById('coverPage').style.display = 'none';
+                document.getElementById('mainContent').style.display = 'block';
+                
+                // Show Music Button
+                document.getElementById('musicToggle').classList.remove('hidden');
+                
+                // Play Music
+                playMusic();
+                
+                // Trigger initial scroll reveal
+                reveal();
+            }, 1000);
+        }
+
+        // 3. Audio Control
+        function playMusic() {
+            bgMusic.play().then(() => {
+                isPlaying = true;
+                document.getElementById('musicIcon').classList.add('spin');
+            }).catch(e => console.log("Audio autoplay prevented by browser"));
+        }
+
+        function toggleMusic() {
+            if (isPlaying) {
+                bgMusic.pause();
+                document.getElementById('musicIcon').classList.remove('spin');
+            } else {
+                bgMusic.play();
+                document.getElementById('musicIcon').classList.add('spin');
+            }
+            isPlaying = !isPlaying;
+        }
+
+        // 4. Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100; // when to trigger
+
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        document.getElementById('mainContent').addEventListener("scroll", reveal);
+
+        // 5. Copy to Clipboard Function
+        function copyText(text, btnElement) {
+            navigator.clipboard.writeText(text).then(() => {
+                // Change button text temporarily
+                const originalText = btnElement.innerHTML;
+                btnElement.innerHTML = '<i class="fas fa-check"></i> Copied';
+                btnElement.classList.replace('text-sage', 'text-green-600');
+                
+                // Show Toast
+                const toast = document.getElementById('toast');
+                toast.style.opacity = '1';
+                
+                setTimeout(() => {
+                    btnElement.innerHTML = originalText;
+                    btnElement.classList.replace('text-green-600', 'text-sage');
+                    toast.style.opacity = '0';
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
